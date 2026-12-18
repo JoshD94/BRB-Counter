@@ -1,0 +1,14 @@
+.DS_Store
+local.properties
+.gradle/
+build/
+release/
+tmp/
+outputs/
+bundle/
+compileDebugKotlin/
+compileReleaseKotlin/
+kaptGenerateStubs*/
+kotlinToolingMetadata/
+*.aab
+*.apk
